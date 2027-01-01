@@ -1,3 +1,3 @@
-x=10
-y=20
+x=input()
+y=input()
 print(x-y)
